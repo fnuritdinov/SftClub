@@ -1,0 +1,6 @@
+log INFO 
+log ERROR 
+log INFO 
+log WARNING 
+log ERROR
+log INFO 
