@@ -1,0 +1,9 @@
+Sami 2
+Vali 1
+Ali 3
+/home 3
+/profile 1
+/products 1
+/cart 1
+%!d(string=Ali) %!s(int=3)
+/home 3
